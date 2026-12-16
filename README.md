@@ -32,3 +32,24 @@ integrated with LLVM compiler optimization.
 Compile:
 ```bash
 javac -d output $(find src -name "*.java")
+
+
+## Application Screenshots
+
+### 1. Main Dashboard
+![MLTRACE Dashboard](screenshots/dashboard.png)
+
+### 2. Prediction Result
+![Prediction Result](screenshots/prediction.png)
+
+### 3. LLVM Benchmark
+![LLVM Benchmark](screenshots/benchmark.png)
+
+### 4. Prediction History
+![Prediction History](screenshots/prediction-history.png)
+
+### 5. Dataset Viewer
+![Dataset Viewer](screenshots/dataset-viewer.png)
+
+### 6. Residual Analysis
+![Residual Analysis](screenshots/residual-analysis.png)
