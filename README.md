@@ -34,6 +34,11 @@ Compile:
 javac -d output $(find src -name "*.java")
 ```
 
+Run:
+```bash
+java -cp output Dashboard
+```
+
 
 ## Application Screenshots
 
