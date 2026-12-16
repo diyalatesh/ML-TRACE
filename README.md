@@ -32,6 +32,7 @@ integrated with LLVM compiler optimization.
 Compile:
 ```bash
 javac -d output $(find src -name "*.java")
+'''
 
 
 ## Application Screenshots
